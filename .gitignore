@@ -12,3 +12,8 @@
 
 pkg/
 src/
+__pycache__/
+*.py[cod]
+*.pyc
+venv/
+.env/
